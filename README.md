@@ -50,19 +50,6 @@ Graduando em **Tecnologia em Análise e Desenvolvimento de Sistemas (TADS)** pel
 
 ---
 
-## 🎯 Áreas de interesse
-
-- Engenharia de infraestrutura e plataformas.
-- DevOps, CI/CD e GitOps.
-- Infraestrutura como código (IaC).
-- Cloud computing e ambientes híbridos.
-- Observabilidade e monitoramento.
-- Automação de operações e processos.
-- Arquitetura e integração de sistemas.
-- Segurança, disponibilidade e confiabilidade.
-
----
-
 ## 📊 GitHub
 
 <p align="center">
